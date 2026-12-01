@@ -104,11 +104,16 @@ h1{
     font-size: 0.8rem;
     color: var(--white);
     font-weight: 600;
+    transition: 0.7s;
 }
 
 .tocart:hover{
     cursor: pointer;
     background: var(--green700);
+}
+
+.tocart:active{
+    transform: scale(1.2);
 }
 
 @media (max-width: 760px) {
