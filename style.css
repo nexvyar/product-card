@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,0..900&display=swap');
+
+
+:root{
+    --green500: hsl(158, 36%, 37%);
+    --green700: hsl(158, 42%, 18%);
+    --black: hsl(212, 21%, 14%);
+    --grey: hsl(228, 12%, 48%);
+    --cream: hsl(30, 38%, 92%);
+    --white: hsl(0, 0%, 100%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--cream);
+    min-height: calc(100vh - 0.1px);
+}
+
+.product-card {
+    max-width: 640px;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 1rem;
+}
+
+.img-cont{
+    width: 50%;
+    display: flex;
+}
+
+.featured-img  {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content{
+    width: 50%;
+    padding: 2rem;
+}
+
+h3{
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: var(--grey);
+    margin-bottom: 1rem;
+}
+
+h1{
+    font-weight: 700;
+    font-family: "Fraunces", serif;
+    font-size: 1.56rem;
+}
+
+.description{
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--grey);
+    margin: 1rem 0;
+}
+
+.amount{
+    font-family: "Fraunces", serif;
+    font-size: 1.58rem;
+    color: var(--green700);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 700;
+}
+
+.amount span{
+    font-family: "Montserrat", sans-serif;
+    display : inline-block;
+    font-size: 0.7rem;
+    color: var(--grey);
+    vertical-align: middle;
+    align-self: center;
+    text-decoration: line-through;
+}
+
+.tocart{
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    border-radius: 10px;
+    background: var(--green500);
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: var(--white);
+    font-weight: 600;
+}
+
+.tocart:hover{
+    cursor: pointer;
+    background: var(--green700);
+}
+
+@media (max-width: 760px) {
+    .product-card{
+        flex-direction: column;
+    }
+    
+    .img-cont, .content{
+        width: 100%;
+    }   
+
+    .featured-img  {
+        width: 100%;
+        height : 250px;
+        object-fit: cover;
+    }
+}
